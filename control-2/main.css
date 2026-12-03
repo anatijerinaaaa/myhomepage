@@ -39,7 +39,7 @@ body{
 
 .water.reveal{
 
-  display:block;
+  /* display:block; */
   transition:1s;
 
 }
@@ -61,7 +61,7 @@ body{
 
   height:600px;
   width:200px;
-  top:75px;
+  
   position:fixed;
   background-color:rgb(172, 110, 141);
 
@@ -106,11 +106,20 @@ body{
   transition: 1s;
 }
 
+.icons{
+
+  width:100%;
+  display:flex;
+  flex-wrap:wrap;
+  
+
+}
+
 .lotus-pose{
 
   height:50px;
   width:50px;
-  position:relative;
+  /* position:relative; */
   /* bottom:600px;
   right: 450px; */
   right:-200px;
@@ -127,7 +136,7 @@ body{
 
   height:50px;
   width:50px;
-  position:relative;
+  /* position:relative; */
   /* bottom:600px;
   right: 450px; */
   right:-200px;
@@ -141,7 +150,7 @@ body{
 
   height:50px;
   width:50px;
-  position:relative;
+ 
   /* bottom:600px;
   right: 450px; */
   right:-200px;

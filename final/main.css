@@ -1,0 +1,78 @@
+
+* {
+  box-sizing: border-box;
+}
+img {
+    max-width:100%;
+}
+
+a{
+
+    color:rgb(255, 96, 175
+    );
+    /* text-decoration:none; */
+}
+
+a:hover{
+    color:khaki;
+}
+
+body {
+  background-color:beige;
+  background-image: url(gallery-walls.avif);
+  background-repeat:no repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
+
+.middle-container{
+
+  margin:0;
+  margin-top:70px;
+  display:grid;
+  place-items:center;
+
+
+}
+
+.painting-1{
+
+  height:200px;
+  width:400px;
+
+  
+}
+
+.left-container{
+
+  margin-top:-90px;
+  display:flex;
+  justify-content: flex-start;
+  align-items:center;
+  margin-left:30px;
+
+}
+
+.painting-2{
+
+  height:200px;
+  width:300px;
+}
+
+.right-container{
+
+  margin-top:-200px;
+  display:flex;
+  justify-content:flex-end;
+  margin-right:40px;
+  
+  
+}
+
+.print-1{
+
+  height:400px;
+  width:200px;
+}
+

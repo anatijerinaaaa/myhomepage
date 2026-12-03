@@ -1,61 +1,61 @@
-$( ".draggable, .draggable-lotus, .draggable-tree, .draggable-mountain" ).draggable({ snap: ".mat", grid:[20,20], containment: "container",
- });
+// $( ".draggable, .draggable-lotus, .draggable-tree, .draggable-mountain" ).draggable({ snap: ".mat", snap:".mat-2",snap:".mat-3", grid:[20,20], containment: "container",
+//  });
 
 
 
 //alows pngs to be dragable
 
-// $(".draggable").draggable({
+$(".draggable").draggable({
     
-//     containment:".container",
-//     scroll:false,
-//     snap:true,
-//     grid:[20,20]
+    containment:".container",
+    scroll:false,
+    snap:true,
+    grid:[20,20]
    
 
-// }
-// );
+}
+);
 
 
 
-// //allows lotus-pose icon to be draggable
-// $(".lotus-pose").draggable();
-// $(".draggable-lotus").draggable({
+//allows lotus-pose icon to be draggable
+$(".lotus-pose").draggable();
+$(".draggable-lotus").draggable({
     
-//     containment:".container",
-//     scroll:false,
-//     // snap:true,
-//     grid:[20,20]
+    containment:".container",
+    scroll:false,
+    // snap:true,
+    grid:[20,20]
    
 
-// }
-// );
+}
+);
 
-// //allows tree-pose icon to be draggable
-// $(".tree-pose").draggable();
-// $(".draggable-tree").draggable({
+//allows tree-pose icon to be draggable
+$(".tree-pose").draggable();
+$(".draggable-tree").draggable({
     
-//     containment:".container",
-//     scroll:false,
-//     snap:true,
-//     grid:[20,20]
+    containment:".container",
+    scroll:false,
+    snap:true,
+    grid:[20,20]
    
 
-// }
-// );
+}
+);
 
-// //allows tree-pose icon to be draggable
-// $(".mountain-pose").draggable();
-// $(".draggable-mountain").draggable({
+//allows tree-pose icon to be draggable
+$(".mountain-pose").draggable();
+$(".draggable-mountain").draggable({
     
-//     containment:".container",
-//     scroll:false,
-//     snap:true,
-//     grid:[20,20]
+    containment:".container",
+    scroll:false,
+    snap:true,
+    grid:[20,20]
    
 
-// }
-// );
+}
+);
 
 
 //allows a pink glow around mat when lotus is dragged and dropped on top
@@ -72,9 +72,9 @@ $(function(){
             $(mat).addClass("lotus-glow");
         },
 
-        out:function(event,ui){
-            $(mat).removeClass("lotus-glow");
-        }
+        // out:function(event,ui){
+        //     $(mat).removeClass("lotus-glow");
+        // }
         
         
     });
