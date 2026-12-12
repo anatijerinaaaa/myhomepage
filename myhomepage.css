@@ -1,3 +1,181 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
-    background-color:honeydew;
+    background-color:#ffb1ef;
+    background-image: url("AdobeStock_1624867084.png");
+     background-size: cover;     
+  background-position: center; 
+  background-repeat: no-repeat;
+  min-height: 100vh;           
+  margin: 0;
+  
+  display:flex;
+  justify-content:center;
+  align-items:center;
+ 
+  
+}
+
+.container{
+
+    position:relative;
+    width:900px;
+    height:500px;
+    overflow:hidden;
+    /* background-color:darkkhaki; */
+
+
+   
+    
+
+}
+
+.sprinkle-1{
+
+display: inline-block;      
+  padding: 6px 16px;           /* Adds breathing room inside the pill */
+ 
+  border-radius: 9999px;       /* Forces full semi-circle ends at any text size */
+  background-color:  #ffb1ef;
+  color:white;
+  text-decoration:none;
+  font-family: sans-serif;
+  font-size: 10px;
+  line-height: 1; 
+
+  margin-top:200px;
+  margin-left:100px;
+
+  position:absolute;
+
+}
+
+.sprinkle-2{
+
+ display: inline-block;      
+  padding: 6px 16px;           
+  border: 0px solid #9eecff;  
+  border-radius: 9999px;       
+  background-color:  #9eecff;
+  color:white;
+  text-decoration:none;
+  font-family: sans-serif;
+  font-size: 10px;
+  line-height: 1; 
+
+  margin-top:250px;
+  margin-left:300px;
+
+  position:absolute;
+
+  
+
+
+}
+
+
+.sprinkle-3{
+
+     display: inline-block;      
+  padding: 6px 16px;           
+  border: 0px solid #ffff82;  
+  border-radius: 9999px;       
+  background-color:  #ffff82;
+  color:white;
+  text-decoration:none;
+  font-family: sans-serif;
+  font-size: 10px;
+  line-height: 1; 
+
+  margin-top:5px;
+  margin-left:430px;
+
+  position:absolute;
+
+
+}
+
+.sprinkle-4{
+
+         display: inline-block;      
+  padding: 6px 16px;           
+  border: 0px solid #ffbc82;  
+  border-radius: 9999px;       
+  background-color:  #ffbc82;
+  color:white;
+  text-decoration:none;
+  font-family: sans-serif;
+  font-size: 10px;
+  line-height: 1; 
+
+ margin-top:90px;
+  margin-left:600px;
+
+  position:absolute;
+
+}
+
+.sprinkle-5{
+
+            display: inline-block;      
+  padding: 6px 16px;           
+  border: 0px solid #9b82ff;  
+  border-radius: 9999px;       
+  background-color:  #9b82ff;
+  color:white;
+  text-decoration:none;
+  font-family: sans-serif;
+  font-size: 10px;
+  line-height: 1; 
+
+  margin-top:65px;
+  margin-left:200px;
+
+  position:absolute;
+
+
+}
+
+
+.sprinkle-6{
+
+            display: inline-block;      
+  padding: 6px 16px;           
+  border: 0px solid #82ffcf;  
+  border-radius: 9999px;       
+  background-color:  #82ffcf;
+  color:white;
+  text-decoration:none;
+  font-family: sans-serif;
+  font-size: 10px;
+  line-height: 1; 
+
+  margin-top:200px;
+  margin-left:630px;
+
+  position:absolute;
+
+    
+}
+
+.sprinkle-7{
+
+            display: inline-block;      
+  padding: 6px 16px;           
+  border: 0px solid #dd63ff;  
+  border-radius: 9999px;       
+  background-color:  #dd63ff;;
+  color:white;
+  text-decoration:none;
+  font-family: sans-serif;
+  font-size: 10px;
+  line-height: 1; 
+
+  margin-top:300px;
+  margin-left:500px;
+
+  position:absolute;
+
 }
